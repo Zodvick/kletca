@@ -20,3 +20,8 @@ Telegram Bot for LoL
 A bot that sends League of Legends info via Telegram.  
 ![C#](https://img.shields.io/badge/-C%23-239120?style=flat&logo=csharp&logoColor=white)  
 🔗 [View Project](https://github.com/Zodvick/Telegram-Bot-LoL)
+
+📬 Contact
+
+📧 Email: [h3yseilend@gmail.com](mailto:h3yseilend@gmail.com)
+💬 Telegram: [@kletcaa](https://t.me/kletcaa)
