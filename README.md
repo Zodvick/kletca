@@ -15,11 +15,14 @@ And when the code is done, I love cozy hangouts with friends, good conversations
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Zodvick&show_icons=true&theme=radical)
 ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Zodvick&layout=compact&theme=radical)
 
+
+
+
 🚀 C# Project 
 Telegram Bot for LoL
 A bot that sends League of Legends info via Telegram.  
 ![C#](https://img.shields.io/badge/-C%23-239120?style=flat&logo=csharp&logoColor=white)  
-🔗 [View Project](https://github.com/Zodvick/Telegram-Bot-LoL)
+🔗 [View Project](https://github.com/Zodvick/lol_telegram_bot)
 
 📬 Contact
 
